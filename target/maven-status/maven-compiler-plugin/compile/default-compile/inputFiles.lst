@@ -1,0 +1,9 @@
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\App.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\config\DatabaseConfig.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\dao\DepartmentDao.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\dao\PersonDao.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\db\DatabaseSetup.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\mapper\RowMapper.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\model\Department.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\model\Person.java
+C:\WorkProjects\jdbc\src\main\java\com\example\jdbc\service\DataService.java
